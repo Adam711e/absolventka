@@ -1,0 +1,8 @@
+scikit_learn
+numpy
+shap
+pandas
+qsharp
+azure-quantum
+skfeature_chappers
+joblib

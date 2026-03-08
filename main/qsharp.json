@@ -1,0 +1,5 @@
+{
+    "author": "Adam Brentner",
+    "license": "MIT",
+    "files": ["src/create_individual.qs"]
+}

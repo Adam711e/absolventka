@@ -1,0 +1,183 @@
+accuracy after K best selection: 0.6730769230769231
+--------
+Generation 0 - Best fitness: 0.69615385
+Generation 1 - Best fitness: 0.70384615
+Generation 2 - Best fitness: 0.71923077
+Generation 3 - Best fitness: 0.72307692
+Generation 4 - Best fitness: 0.72307692
+Generation 5 - Best fitness: 0.72307692
+Generation 6 - Best fitness: 0.72307692
+Generation 7 - Best fitness: 0.72307692
+Generation 8 - Best fitness: 0.72307692
+Generation 9 - Best fitness: 0.72692308
+Best fitness after 10 generations: 0.72692308
+--------
+accuracy after evolutionary algorithm: 0.7269230769230769
+700.1320431232452 s
+--------
+Generation 0 - Best fitness: 0.69615385
+Generation 1 - Best fitness: 0.71538462
+Generation 2 - Best fitness: 0.71538462
+Generation 3 - Best fitness: 0.71538462
+Generation 4 - Best fitness: 0.71538462
+Generation 5 - Best fitness: 0.71538462
+Generation 6 - Best fitness: 0.71538462
+Generation 7 - Best fitness: 0.71538462
+Generation 8 - Best fitness: 0.71538462
+Generation 9 - Best fitness: 0.71538462
+Best fitness after 10 generations: 0.71923077
+--------
+accuracy after quantum evolutionary algorithm: 0.7192307692307692
+370.43765687942505 s
+--------
+Generation 0 - Best fitness: 0.70769231
+Generation 1 - Best fitness: 0.70769231
+Generation 2 - Best fitness: 0.70769231
+Generation 3 - Best fitness: 0.71153846
+Generation 4 - Best fitness: 0.71538462
+Generation 5 - Best fitness: 0.71538462
+Generation 6 - Best fitness: 0.71538462
+Generation 7 - Best fitness: 0.71538462
+Generation 8 - Best fitness: 0.72307692
+Generation 9 - Best fitness: 0.72307692
+Generation 10 - Best fitness: 0.72307692
+Generation 11 - Best fitness: 0.72307692
+Generation 12 - Best fitness: 0.72307692
+Generation 13 - Best fitness: 0.72307692
+Generation 14 - Best fitness: 0.73846154
+Generation 15 - Best fitness: 0.73846154
+Generation 16 - Best fitness: 0.73846154
+Generation 17 - Best fitness: 0.73846154
+Generation 18 - Best fitness: 0.73846154
+Generation 19 - Best fitness: 0.73846154
+Best fitness after 20 generations: 0.74230769
+--------
+accuracy after evolutionary algorithm two: 0.7423076923076923
+1481.6873033046722 s
+--------
+Generation 0 - Best fitness: 0.69230769
+Generation 1 - Best fitness: 0.69615385
+Generation 2 - Best fitness: 0.69615385
+Generation 3 - Best fitness: 0.70000000
+Generation 4 - Best fitness: 0.71153846
+Generation 5 - Best fitness: 0.71153846
+Generation 6 - Best fitness: 0.71923077
+Generation 7 - Best fitness: 0.71923077
+Generation 8 - Best fitness: 0.71923077
+Generation 9 - Best fitness: 0.71923077
+Generation 10 - Best fitness: 0.72307692
+Generation 11 - Best fitness: 0.72692308
+Generation 12 - Best fitness: 0.73076923
+Generation 13 - Best fitness: 0.73076923
+Generation 14 - Best fitness: 0.73076923
+Generation 15 - Best fitness: 0.73846154
+Generation 16 - Best fitness: 0.74230769
+Generation 17 - Best fitness: 0.74230769
+Generation 18 - Best fitness: 0.74615385
+Generation 19 - Best fitness: 0.74615385
+Best fitness after 20 generations: 0.74615385
+--------
+accuracy after quantum evolutionary algorithm two: 0.7461538461538462
+920.4971446990967 s
+--------
+         gene  ...      Diff
+0     PDE4DIP  ...  0.000897
+1     TRABD2A  ...  0.015648
+2      BLTP3A  ...  0.002079
+3      MICAL3  ...  0.035550
+4       MZT2A  ...  0.001003
+5      LRRC57  ...  0.001619
+6    SLC25A53  ...  0.031415
+7       NUDT8  ...  0.001294
+8     SLC35G2  ...  0.181880
+9     MIR4749  ...  0.042968
+10     SECTM1  ...  0.089372
+11      CCND3  ...  0.002261
+12    RASGRP3  ...  0.003263
+13       BAG2  ...  0.112774
+14     ERICH1  ...  0.006260
+15     FIGNL1  ...  0.075154
+16      MYO3A  ...  0.148370
+17    KLHDC10  ...  0.001486
+18      DNM1L  ...  0.075155
+19      VSTM4  ...  0.175369
+20     ATP11B  ...  0.029741
+21       COQ6  ...  0.001162
+22       HCN4  ...  0.153357
+23      KAT6A  ...  0.002273
+24      RSRC2  ...  0.001311
+25     PRKAB2  ...  0.001758
+26       H1FX  ...  0.000698
+27     OTULIN  ...  0.001665
+28      CHEK1  ...  0.000741
+29    MIR6735  ...  0.064354
+30     ZNF467  ...  0.000900
+31       OXSM  ...  0.002799
+32      TDRD9  ...  0.039746
+33      RBM44  ...  0.059336
+34      LAMB3  ...  0.290503
+35       GSC2  ...  0.105573
+36       DGKE  ...  0.000765
+37       NARS  ...  0.005496
+38      UFSP1  ...  0.001062
+39      NR2F6  ...  0.002103
+40     COL9A1  ...  0.094789
+41      STX10  ...  0.001008
+42  LOC283070  ...  0.087462
+43    MAP3K13  ...  0.019313
+44    PCDHGB2  ...  0.080498
+45     LRRC72  ...  0.033659
+46     IL11RA  ...  0.110134
+47      ARPC2  ...  0.000701
+48  C20orf195  ...  0.073219
+49    ZNF286B  ...  0.003236
+50      LECT1  ...  0.108895
+51    BLOC1S2  ...  0.001809
+52    FOXD4L1  ...  0.235154
+53       ENHO  ...  0.006524
+54    TXNDC11  ...  0.000476
+55     LRRC71  ...  0.078387
+56      PQLC3  ...  0.000939
+57       NBL1  ...  0.022238
+58  C20orf166  ...  0.048068
+59    MIR6884  ...  0.185873
+60     PAPSS2  ...  0.016590
+61     PPAP2A  ...  0.003037
+62        CFB  ...  0.097788
+63    COL27A1  ...  0.003658
+64      PAQR9  ...  0.209155
+65       WWC1  ...  0.001160
+66       E2F2  ...  0.000945
+67      INCA1  ...  0.000828
+68      MED20  ...  0.000758
+69       NWD1  ...  0.150709
+70   KIAA1279  ...  0.005292
+71    RASGRF2  ...  0.392948
+72       CLK4  ...  0.041015
+73    PPP2R5E  ...  0.001735
+74     LRRC4C  ...  0.028302
+75      STK33  ...  0.067365
+76     FBXO48  ...  0.001099
+77     ZNF707  ...  0.044510
+78      GLUD1  ...  0.002239
+79        TFG  ...  0.002222
+80    SLC46A3  ...  0.033828
+81      OCEL1  ...  0.064830
+82     HSPA14  ...  0.001276
+83     FBXL18  ...  0.001825
+84    PPP4R1L  ...  0.001967
+85     STARD8  ...  0.071816
+86     GOLGA4  ...  0.001061
+87       SYT6  ...  0.080407
+88      NFKB1  ...  0.001390
+89       THRA  ...  0.002929
+90     CACYBP  ...  0.000792
+91      FFAR2  ...  0.187434
+92       NID2  ...  0.245362
+93     ZNF672  ...  0.001918
+94       FGF8  ...  0.040121
+95      CLIP2  ...  0.001204
+96      WDR26  ...  0.001582
+97       RPSA  ...  0.002994
+98       PCNT  ...  0.001788
+99  MIR4458HG  ...  0.061502
